@@ -295,3 +295,11 @@ h3 { font-weight: 700; font-size: 1.2rem; }
   mask-composite: intersect;
 }
 .gt-note { margin: 0; padding: .7rem .9rem; border-radius: .8rem; background: #fff6d6; border-left: 4px solid var(--yellow); font-size: .9rem; line-height: 1.45; }
+
+/* GivingTuesday strip (shows itself 30 Nov to 2 Dec only) */
+.gt-strip { background: var(--yellow); color: var(--ink); }
+.gt-strip[hidden], .gt-note[hidden] { display: none; }
+.gt-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1rem; padding: .75rem 0; }
+.gt-inner p { margin: 0; font-size: .92rem; line-height: 1.4; flex: 1 1 18rem; }
+.gt-inner b { font-family: var(--head); }
+.gt-strip .btn--give { background: var(--ink); color: var(--white); }
