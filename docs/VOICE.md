@@ -11,3 +11,4 @@ Set by Stacey on 26 November 2026. Use this for every message written in her nam
 - Closes with gratitude and a gentle image: "Thank you for helping me carry this one a little further. ❤️"
 - Red heart ❤️, used sparingly. No em dashes. Never "gift". Not a sob story.
 - Name: Track Her Case (not "Trace Her Case").
+- Amounts (30 Nov 2026): do not lead with "R150 keeps it running for an hour". It anchors people to a small amount. Lead with larger amounts, such as R3,370 for a full day.
