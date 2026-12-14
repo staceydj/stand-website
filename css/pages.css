@@ -568,3 +568,16 @@ ol.stages, ol.timeline { list-style: none; margin: 0; padding: 0; }
 .ways [data-card-link] { cursor: pointer; transition: transform .3s var(--ease), box-shadow .3s; }
 .ways [data-card-link]:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(0,0,0,.18); }
 .ways [data-card-link] h3 + .btn-pill { margin: .25rem 0 1rem; }
+
+/* Give directly: EFT featured (Dec 2026) */
+.eft-feature { display: grid; grid-template-columns: 1fr; gap: clamp(1.5rem, 3vw, 2.5rem); padding: clamp(1.5rem, 3.5vw, 2.75rem); border: 2px solid var(--yellow); scroll-margin-top: 6rem; transform: none; }
+@media (min-width: 900px) { .eft-feature { grid-template-columns: 1.05fr 1fr; align-items: start; } }
+.eft-tag { display: inline-block; margin: 0 0 .9rem; background: var(--yellow); color: var(--green-800); font-weight: 700; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; padding: .35rem .8rem; border-radius: 999px; }
+.eft-feature h3 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); margin: 0 0 .75rem; }
+.eft-steps { display: grid; gap: .9rem; margin: 1.25rem 0; }
+.eft-steps p { margin: 0; font-size: .95rem; line-height: 1.55; }
+.eft-steps b { display: block; color: var(--yellow); }
+.eft-tell { display: flex; flex-wrap: wrap; gap: .75rem; }
+.eft-feature .bank { margin: 0; }
+.ways-more { text-align: center; margin: clamp(2.5rem, 5vw, 3.5rem) 0 1.25rem; font-family: var(--font-hand); font-size: 1.8rem; color: var(--yellow); }
+.ways-wrap .card.eft-feature, .card.eft-feature:hover { transform: none; background: var(--green-700); color: var(--white); }
