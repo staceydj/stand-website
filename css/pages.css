@@ -581,3 +581,14 @@ ol.stages, ol.timeline { list-style: none; margin: 0; padding: 0; }
 .eft-feature .bank { margin: 0; }
 .ways-more { text-align: center; margin: clamp(2.5rem, 5vw, 3.5rem) 0 1.25rem; font-family: var(--font-hand); font-size: 1.8rem; color: var(--yellow); }
 .ways-wrap .card.eft-feature, .card.eft-feature:hover { transform: none; background: var(--green-700); color: var(--white); }
+.eft-privacy { font-size: .8rem; line-height: 1.5; opacity: .85; margin: .9rem 0 0; }
+.eft-privacy a, .eft-safe a { color: inherit; font-weight: 700; }
+.eft-safe { grid-column: 1 / -1; margin: 0; padding: .8rem 1rem; border-radius: var(--radius-md); background: rgba(239,179,0,.12); border: 1px solid rgba(239,179,0,.45); font-size: .9rem; }
+.eft-safe b { color: var(--yellow); }
+.bank small { font-weight: 500; opacity: .8; font-size: .8rem; }
+.bank dd:has(small) { flex-direction: column; align-items: flex-start; gap: 0; }
+.trust { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .75rem; max-width: 60rem; margin: 0 auto clamp(2rem, 4vw, 3rem); padding: 0; list-style: none; text-align: center; }
+.trust li { border: 1px solid rgba(255,255,255,.18); border-radius: var(--radius-md); padding: .8rem 1rem; font-size: .85rem; line-height: 1.4; }
+.trust b { display: block; color: var(--yellow); font-size: 1.05rem; }
+@media (min-width: 900px) { .trust { grid-template-columns: 1fr 1.2fr .8fr 1.8fr; } }
+.thanks-16 { max-width: 44rem; margin: 1.25rem auto 0; font-style: italic; font-size: .95rem; opacity: .9; text-align: center; }
