@@ -592,3 +592,9 @@ ol.stages, ol.timeline { list-style: none; margin: 0; padding: 0; }
 .trust b { display: block; color: var(--yellow); font-size: 1.05rem; }
 @media (min-width: 900px) { .trust { grid-template-columns: 1fr 1.2fr .8fr 1.8fr; } }
 .thanks-16 { max-width: 44rem; margin: 1.25rem auto 0; font-style: italic; font-size: .95rem; opacity: .9; text-align: center; }
+.trust { max-width: 66rem; }
+@media (min-width: 900px) { .trust { grid-template-columns: 1fr 1.2fr .8fr 1.8fr auto; align-items: stretch; } }
+.trust li.trust-badge { border: 0; padding: 0; display: flex; align-items: center; justify-content: center; }
+.trust-badge img { width: 5.5rem; height: auto; display: block; }
+.ways .gg-badge { position: absolute; top: 1.25rem; right: 1.25rem; width: 4.5rem; height: auto; }
+.ways article:has(.gg-badge) { position: relative; }
