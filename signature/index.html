@@ -16,11 +16,23 @@
 <body>
   <div class="wrap">
     <h1>STAND holiday email signature banner</h1>
-    <p>Select everything inside the dotted box (the banner and the line under it), copy it, and paste it into your email signature.</p>
-    <div class="box">
+    <p>Click the yellow button to copy the banner and its link. Then paste it into your email signature.</p>
+    <p><button type="button" id="copy-sig" style="background:#efb300;color:#0d352e;border:0;border-radius:99px;font:bold 15px Arial,sans-serif;padding:12px 22px;cursor:pointer">Copy signature banner</button> <span id="copied" style="margin-left:8px;font-weight:bold;color:#0f5f6b"></span></p>
+    <div class="box" id="sig">
       <a href="https://standaction.co.za/donate/" target="_blank"><img src="https://standaction.co.za/sig-holiday.jpg" width="480" height="120" alt="Season's greetings from STAND. This holiday season, stand with us. Support our work for justice, health and human rights. Give to STAND." style="display:block;border:0;width:480px;max-width:100%;height:auto;border-radius:6px"></a>
       <p style="margin:8px 0 0;font:13px/1.4 Arial,sans-serif;color:#08343c"><a href="https://standaction.co.za/donate/" style="color:#0f5f6b;font-weight:bold">Support STAND's work</a></p>
     </div>
   </div>
+  <script>
+  document.getElementById('copy-sig').addEventListener('click', function () {
+    var box = document.getElementById('sig'), msg = document.getElementById('copied');
+    var range = document.createRange(); range.selectNodeContents(box);
+    var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    sel.removeAllRanges();
+    msg.textContent = ok ? 'Copied. Now paste it into your signature.' : 'Copy did not work. Press Ctrl+C now.';
+    if (!ok) sel.addRange(range);
+  });
+  </script>
 </body>
 </html>
