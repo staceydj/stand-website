@@ -12,3 +12,8 @@ Set by Stacey on 26 November 2026. Use this for every message written in her nam
 - Red heart ❤️, used sparingly. No em dashes. Never "gift". Not a sob story.
 - Name: Track Her Case (not "Trace Her Case").
 - Amounts (30 Nov 2026): do not lead with "R150 keeps it running for an hour". It anchors people to a small amount. Lead with larger amounts, such as R3,370 for a full day.
+
+## Fonts in email and signatures (16 Dec 2026)
+Never use Georgia or any serif font in email signatures or emails. Stacey dislikes the "bold curvy" look.
+Use Montserrat with Arial as the fallback (font-family: Montserrat, Arial, Helvetica, sans-serif) for everything, including her name.
+On graphics and banners: Playfair Display upright (never yellow italic accents in headings), Montserrat for body and buttons, the Handwritten font in yellow for small lines above headings ("Season's greetings from STAND").
