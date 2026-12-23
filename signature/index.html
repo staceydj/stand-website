@@ -57,15 +57,25 @@
     </div>
   </div>
   <script>
+  function legacyCopy(box) {
+    var range = document.createRange(); range.selectNodeContents(box);
+    var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    sel.removeAllRanges();
+    return ok;
+  }
   document.querySelectorAll('[data-copy-sig]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var box = document.getElementById(btn.dataset.copySig), msg = btn.nextElementSibling;
-      var range = document.createRange(); range.selectNodeContents(box);
-      var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
-      var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
-      sel.removeAllRanges();
-      msg.textContent = ok ? 'Copied. Now paste it into your signature.' : 'Copy did not work. Press Ctrl+C now.';
-      if (!ok) sel.addRange(range);
+      var html = '<html><body>' + box.innerHTML.trim() + '</body></html>';
+      var text = box.innerText;
+      var done = function (ok) { msg.textContent = ok ? 'Copied. Now paste it into your signature.' : 'Copy did not work. Please tell Claude.'; };
+      if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+        navigator.clipboard.write([new ClipboardItem({
+          'text/html': new Blob([html], { type: 'text/html' }),
+          'text/plain': new Blob([text], { type: 'text/plain' })
+        })]).then(function () { done(true); }, function () { done(legacyCopy(box)); });
+      } else { done(legacyCopy(box)); }
     });
   });
   </script>
